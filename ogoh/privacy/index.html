@@ -1,0 +1,256 @@
+<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OGOH — Политика конфиденциальности / Maxfiylik siyosati</title><meta name="robots" content="index,follow"><style>*{box-sizing:border-box}body{margin:0;font:16px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1b1f23;background:#f6f7f9}
+main{max-width:860px;margin:0 auto;padding:24px 18px 64px}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:22px;letter-spacing:.5px}.logo b{color:#7cb518}nav a{margin-left:12px;color:#2457c5;text-decoration:none;font-weight:600}
+section{background:#fff;border-radius:14px;padding:20px 22px;margin-top:20px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+h1{font-size:26px;margin:8px 0 0}h3{margin-top:28px}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid #e1e4e8;padding:8px;vertical-align:top;text-align:left}th{background:#f0f2f5}footer{margin-top:28px;color:#6a737d;font-size:13px}</style></head>
+<body><main><header><div class="logo">OG<b>O</b>H</div><nav><a href="#ru">Русский</a><a href="#uz">O‘zbekcha</a></nav></header>
+<section id="ru"><h1>Политика конфиденциальности OGOH</h1><p><strong>Последнее обновление:</strong> 08.12.2026</p>
+<p><strong>Кто мы.</strong> Приложение OGOH («OGOH», «мы») — помощник водителя: спидометр и предупреждения о камерах контроля скорости в Узбекистане. Ответственное лицо: Ваисов Азизжон (Azizjon Vaisov), г. Самарканд, ул. Зиёлилар, 31А. Связь: sambnbsup@gmail.com, Telegram: @creamillion.</p>
+<p><strong>Главное коротко</strong>
+- Ваше местоположение обрабатывается на телефоне. Мы не собираем ваши маршруты на сервер.
+- Мы не продаём данные и не показываем персональную рекламу.
+- Профиль (ник, телефон, марка машины, госномер) хранится только на вашем телефоне, в зашифрованном виде.</p>
+<h3>1. Какие данные использует приложение</h3>
+<table>
+<thead>
+<tr>
+<th>Данные</th>
+<th>Зачем</th>
+<th>Где хранятся</th>
+<th>Передаются ли</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Точное местоположение и скорость (GPS)</td>
+<td>Показывать скорость, предупреждать о камерах, двигать карту</td>
+<td>На телефоне</td>
+<td>Нет. См. п. 2 о запросах карты, погоды и лимитов дорог</td>
+</tr>
+<tr>
+<td>Поездки (время, расстояние, скорость, упрощённая линия маршрута без первых и последних 300 м), треки GPX, «Мои проезды»</td>
+<td>Статистика поездок, записи по вашему желанию</td>
+<td>На телефоне</td>
+<td>Нет. Вы сами решаете, отправлять ли файл кому-то</td>
+</tr>
+<tr>
+<td>Ответы «Камера была?», ваши точки камер и правки</td>
+<td>Точность предупреждений</td>
+<td>На телефоне</td>
+<td>Нет (см. «Изменения»)</td>
+</tr>
+<tr>
+<td>Профиль: ник, телефон, марка машины, госномер</td>
+<td>Ваш профиль в приложении</td>
+<td>Только на телефоне, зашифрованы ключом Android Keystore</td>
+<td>Нет</td>
+</tr>
+<tr>
+<td>Bluetooth-адрес выбранной машины</td>
+<td>Предложить начать поездку при подключении к машине</td>
+<td>На телефоне</td>
+<td>Нет</td>
+</tr>
+<tr>
+<td>Журнал сбоев, диагностика (число предупреждений, потери GPS, расход и температура батареи, память, модель телефона, версия Android)</td>
+<td>Исправление ошибок</td>
+<td>На телефоне</td>
+<td>Только если вы сами нажмёте «Отправить диагностику» и выберете, кому</td>
+</tr>
+<tr>
+<td>Покупки OGOH PRO</td>
+<td>Доступ к PRO</td>
+<td>Google Play</td>
+<td>Обрабатывает Google; мы не видим данные вашей карты</td>
+</tr>
+</tbody>
+</table>
+<h3>2. Какие запросы приложение отправляет в интернет</h3>
+<table>
+<thead>
+<tr>
+<th>Куда</th>
+<th>Что видно получателю</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сервер OGOH (Supabase, Германия)</td>
+<td>IP-адрес, версия базы</td>
+<td>Загрузка базы камер</td>
+</tr>
+<tr>
+<td>OpenFreeMap (сервер плиток карты)</td>
+<td>IP-адрес и участки карты, которые вы смотрите</td>
+<td>Показ карты</td>
+</tr>
+<tr>
+<td>Open-Meteo (погода)</td>
+<td>IP-адрес и координаты, округлённые примерно до 1 км</td>
+<td>Погода на карте и подсказки о гололёде и тумане</td>
+</tr>
+<tr>
+<td>Серверы OpenStreetMap / Overpass</td>
+<td>IP-адрес и район вокруг машины</td>
+<td>Ограничение скорости на дороге</td>
+</tr>
+<tr>
+<td>Сайты gov.uz / МВД</td>
+<td>IP-адрес</td>
+<td>Списки камер</td>
+</tr>
+<tr>
+<td>Google Play</td>
+<td>По правилам Google</td>
+<td>Покупки, обновления</td>
+</tr>
+</tbody>
+</table>
+<p>Эти запросы не содержат вашего имени, телефона, ника или госномера. Получатели работают по своим политикам конфиденциальности.</p>
+<h3>3. Разрешения Android</h3>
+<ul>
+<li><strong>Местоположение</strong> — без него приложение не работает. Фоновое местоположение не запрашивается: OGOH работает, пока открыт или показывает уведомление о поездке.</li>
+<li><strong>Уведомления</strong> — предупреждения о камерах на экране блокировки.</li>
+<li><strong>Bluetooth</strong> (по желанию) — узнать, что телефон подключился к машине.</li>
+<li><strong>Поверх других приложений</strong> (по желанию) — плавающий спидометр.</li>
+<li><strong>Полноэкранные уведомления</strong> (по желанию) — предупреждение поверх экрана блокировки.</li>
+</ul>
+<h3>4. Закрытое бета-тестирование</h3>
+<p>Бета-тестеры дополнительно соглашаются присылать диагностику поездок (без имени, номера машины и точных мест дома/работы) — только по своему согласию, его можно отозвать в любой момент.</p>
+<h3>5. Хранение и удаление</h3>
+<p>Данные хранятся на вашем телефоне, пока вы их не удалите. Удалить всё: Настройки Android → Приложения → OGOH → Хранилище → Очистить данные, или удалить приложение. Поездки и точки можно удалять по одной в приложении. Резервное копирование данных OGOH в облако Google отключено.</p>
+<h3>6. Дети</h3>
+<p>OGOH предназначен для водителей и не рассчитан на детей до 18 лет.</p>
+<h3>7. Ваши права</h3>
+<p>Вы можете узнать, какие данные о вас есть, исправить или удалить их. Пишите: sambnbsup@gmail.com. Мы отвечаем в течение 30 дней.</p>
+<h3>8. Изменения</h3>
+<p>Мы сообщим об изменениях в приложении и на этой странице до того, как они вступят в силу. Планируются: анонимный аккаунт (для отправки ответов «Камера была?» на сервер и подписки), удаление аккаунта в приложении и на сайте.</p>
+<p><strong>Безопасность на дороге.</strong> OGOH — помощник. Он не заменяет внимание на дороге и дорожные знаки. Соблюдайте Правила дорожного движения.</p>
+<hr /></section>
+<section id="uz" lang="uz"><h1>OGOH maxfiylik siyosati</h1><p><strong>Oxirgi yangilanish:</strong> 08.12.2026</p>
+<p><strong>Biz kimmiz.</strong> OGOH ilovasi — haydovchi yordamchisi: O‘zbekistonda spidometr va tezlikni nazorat qiluvchi kameralar haqida ogohlantirish. Mas’ul shaxs: Vaisov Azizjon, Samarqand sh., Ziyolilar ko‘chasi, 31A. Aloqa: sambnbsup@gmail.com, Telegram: @creamillion.</p>
+<p><strong>Qisqacha asosiy</strong>
+- Joylashuvingiz telefonda qayta ishlanadi. Yo‘nalishlaringizni serverga yig‘maymiz.
+- Ma’lumotlarni sotmaymiz va shaxsiy reklama ko‘rsatmaymiz.
+- Profil (taxallus, telefon, mashina markasi, davlat raqami) faqat telefoningizda, shifrlangan holda saqlanadi.</p>
+<h3>1. Ilova qanday ma’lumotlardan foydalanadi</h3>
+<table>
+<thead>
+<tr>
+<th>Ma’lumot</th>
+<th>Nima uchun</th>
+<th>Qayerda saqlanadi</th>
+<th>Uzatiladimi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aniq joylashuv va tezlik (GPS)</td>
+<td>Tezlikni ko‘rsatish, kameralar haqida ogohlantirish, xaritani surish</td>
+<td>Telefonda</td>
+<td>Yo‘q. Xarita, ob-havo va yo‘l chegaralari so‘rovlari haqida 2-bandga qarang</td>
+</tr>
+<tr>
+<td>Safarlar (vaqt, masofa, tezlik, boshi va oxirgi 300 m siz soddalashtirilgan yo‘nalish chizig‘i), GPX treklar, «Mening o‘tishlarim»</td>
+<td>Safar statistikasi, istagingiz bo‘yicha yozuvlar</td>
+<td>Telefonda</td>
+<td>Yo‘q. Faylni kimgadir yuborishni o‘zingiz hal qilasiz</td>
+</tr>
+<tr>
+<td>«Kamera bormidi?» javoblari, o‘z kamera nuqtalaringiz va tuzatishlar</td>
+<td>Ogohlantirishlar aniqligi</td>
+<td>Telefonda</td>
+<td>Yo‘q («O‘zgarishlar»ga qarang)</td>
+</tr>
+<tr>
+<td>Profil: taxallus, telefon, mashina markasi, davlat raqami</td>
+<td>Ilovadagi profilingiz</td>
+<td>Faqat telefonda, Android Keystore kaliti bilan shifrlangan</td>
+<td>Yo‘q</td>
+</tr>
+<tr>
+<td>Tanlangan mashinaning Bluetooth manzili</td>
+<td>Mashinaga ulanganda safarni boshlashni taklif qilish</td>
+<td>Telefonda</td>
+<td>Yo‘q</td>
+</tr>
+<tr>
+<td>Xatolar jurnali, diagnostika (ogohlantirishlar soni, GPS uzilishlari, batareya sarfi va harorati, xotira, telefon modeli, Android versiyasi)</td>
+<td>Xatolarni tuzatish</td>
+<td>Telefonda</td>
+<td>Faqat «Diagnostikani yuborish»ni o‘zingiz bossangiz va kimga yuborishni tanlasangiz</td>
+</tr>
+<tr>
+<td>OGOH PRO xaridlari</td>
+<td>PRO ga kirish</td>
+<td>Google Play</td>
+<td>Google qayta ishlaydi; kartangiz ma’lumotlarini ko‘rmaymiz</td>
+</tr>
+</tbody>
+</table>
+<h3>2. Ilova internetga qanday so‘rovlar yuboradi</h3>
+<table>
+<thead>
+<tr>
+<th>Qayerga</th>
+<th>Qabul qiluvchi nimani ko‘radi</th>
+<th>Nima uchun</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OGOH serveri (Supabase, Germaniya)</td>
+<td>IP manzil, baza versiyasi</td>
+<td>Kameralar bazasini yuklash</td>
+</tr>
+<tr>
+<td>OpenFreeMap (xarita serveri)</td>
+<td>IP manzil va siz ko‘rayotgan xarita qismlari</td>
+<td>Xaritani ko‘rsatish</td>
+</tr>
+<tr>
+<td>Open-Meteo (ob-havo)</td>
+<td>IP manzil va taxminan 1 km gacha yaxlitlangan koordinatalar</td>
+<td>Xaritadagi ob-havo, muz va tuman haqida maslahatlar</td>
+</tr>
+<tr>
+<td>OpenStreetMap / Overpass serverlari</td>
+<td>IP manzil va mashina atrofidagi hudud</td>
+<td>Yo‘ldagi tezlik chegarasi</td>
+</tr>
+<tr>
+<td>gov.uz / IIV saytlari</td>
+<td>IP manzil</td>
+<td>Kameralar ro‘yxati</td>
+</tr>
+<tr>
+<td>Google Play</td>
+<td>Google qoidalari bo‘yicha</td>
+<td>Xaridlar, yangilanishlar</td>
+</tr>
+</tbody>
+</table>
+<p>Bu so‘rovlarda ismingiz, telefoningiz, taxallusingiz va davlat raqamingiz bo‘lmaydi. Qabul qiluvchilar o‘z maxfiylik siyosatlari bo‘yicha ishlaydi.</p>
+<h3>3. Android ruxsatlari</h3>
+<ul>
+<li><strong>Joylashuv</strong> — usiz ilova ishlamaydi. Fon joylashuvi so‘ralmaydi: OGOH ochiq bo‘lganda yoki safar bildirishnomasini ko‘rsatganda ishlaydi.</li>
+<li><strong>Bildirishnomalar</strong> — qulflangan ekranda kameralar haqida ogohlantirish.</li>
+<li><strong>Bluetooth</strong> (ixtiyoriy) — telefon mashinaga ulanganini bilish.</li>
+<li><strong>Boshqa ilovalar ustida</strong> (ixtiyoriy) — suzuvchi spidometr.</li>
+<li><strong>To‘liq ekranli bildirishnomalar</strong> (ixtiyoriy) — qulflangan ekran ustida ogohlantirish.</li>
+</ul>
+<h3>4. Yopiq beta-test</h3>
+<p>Beta-testerlar qo‘shimcha ravishda safar diagnostikasini (ism, mashina raqami va uy/ish joyining aniq joylarisiz) yuborishga rozilik beradi — faqat o‘z roziligi bilan, uni istalgan vaqtda qaytarib olish mumkin.</p>
+<h3>5. Saqlash va o‘chirish</h3>
+<p>Ma’lumotlar o‘chirmaguningizcha telefoningizda saqlanadi. Hammasini o‘chirish: Android sozlamalari → Ilovalar → OGOH → Xotira → Ma’lumotlarni tozalash yoki ilovani o‘chirish. Safarlar va nuqtalarni ilovada bittadan o‘chirish mumkin. OGOH ma’lumotlarini Google bulutiga zaxiralash o‘chirilgan.</p>
+<h3>6. Bolalar</h3>
+<p>OGOH haydovchilar uchun mo‘ljallangan, 18 yoshgacha bo‘lgan bolalar uchun emas.</p>
+<h3>7. Huquqlaringiz</h3>
+<p>Siz haqingizda qanday ma’lumotlar borligini bilish, tuzatish yoki o‘chirish mumkin. Yozing: sambnbsup@gmail.com. 30 kun ichida javob beramiz.</p>
+<h3>8. O‘zgarishlar</h3>
+<p>O‘zgarishlar kuchga kirishidan oldin ilovada va shu sahifada xabar beramiz. Rejada: anonim akkaunt («Kamera bormidi?» javoblarini serverga yuborish va obuna uchun), ilovada va saytda akkauntni o‘chirish.</p>
+<p><strong>Yo‘ldagi xavfsizlik.</strong> OGOH — yordamchi. U yo‘lga e’tibor va yo‘l belgilarini almashtirmaydi. Yo‘l harakati qoidalariga rioya qiling.</p></section>
+<footer>OGOH · Azizjon Vaisov · Samarqand · sambnbsup@gmail.com · Telegram @creamillion</footer></main></body></html>
